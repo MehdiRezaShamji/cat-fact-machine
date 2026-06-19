@@ -20,9 +20,7 @@ A simple CLI tool that fetches random cat facts from a public API and lets you k
 
 1. Clone this repository
 2. Install dependencies:
-
-pip install -r requirements.txt
-3. Run the script:
-
-python main.py
-4. Type `y` to get another fact, or `n` to quit
+3. pip install -r requirements.txt 
+4. Run the script:
+5. python main.py
+6. Type `y` to get another fact, or `n` to quit
